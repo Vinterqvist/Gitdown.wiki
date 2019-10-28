@@ -23,3 +23,5 @@ https://www.tate.org.uk/sites/default/files/styles/width-420/public/images/louis
 https://www.studiointernational.com/images/articles/a/atkins-ed-2014/atkins-film-still-2.jpg
 
 https://ifokus-assets.se/0b1209feed3013d03120a6610ad44a39/shrink/660x800/uploads/ea7/ea729518b94faa964fc0dd692ee781ce/babian.jpg
+
+https://d7hftxdivxxvm.cloudfront.net/?resize_to=width&src=https%3A%2F%2Fd32dm0rphc51dk.cloudfront.net%2FG3ygga2ZLTugLJapoGd9uQ%2Flarger.jpg&width=1200&quality=80
